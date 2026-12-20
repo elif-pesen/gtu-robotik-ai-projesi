@@ -1,11 +1,12 @@
-# GTÜ İŞKUR Gençlik Programı — Robotik ve Yapay Zeka Araştırma Projesi
+# GTÜ İŞKUR Gençlik Programı - Robotik Yapay Zeka Çalışmaları
 
-Bu depo, Gebze Teknik Üniversitesi (GTÜ) bünyesinde yürütülen 16 haftalık Robotik ve Yapay Zeka araştırma projesi kapsamında hazırlanan haftalık kod uygulamalarını ve dokümantasyonu içermektedir.
+Bu depo, Gebze Teknik Üniversitesi Veri Bilimi ve Analitiği bünyesindeki 16 haftalık robotik ve yapay zeka çalışmalarını içerir.
 
 ## Proje Kapsamı ve Temel Kaynaklar
-* **Temel Teori:** Modern Robotics (Lynch & Park) — Rijit Cisim Hareketleri ve Kinematik
-* **Robotik Öğrenme Modelleri:** LeRobot, ACT (Action Chunking with Transformers), OpenVLA
-* **Geliştirme Ortamı:** Python 3, NumPy, Matplotlib (Google Colab)
+* **Temel Teori:** *Modern Robotics*
+* **Robotik Öğrenme Modelleri:** *LeRobot, ACT, OpenVLA*
+* **Geliştirme Ortamı:** Python 3, Google Colab, NumPy, Matplotlib
 
 ## Haftalık İlerleme
-* **Hafta 1:** Python bilimsel hesaplama ortamının kurulması, NumPy ile vektör işlemleri, matris boyut (`.shape`) kontrolleri, 2B dönme matrisi $R(\theta)$ uygulaması ve matematiksel doğrulama testleri (`hafta1_lineer_cebir_ve_kinematik.ipynb`).
+* **Hafta 1:** Python bilimsel hesaplama ortamı, vektörler, norm/boyut kontrolü ve 2B dönme matrisi (`hafta1_lineer_cebir_ve_kinematik.ipynb`).
+* **Hafta 2:** 3B dönme matrisleri (`SO(3)` — `Rx, Ry, Rz` ve çarpım sırası), sayısal/analitik türev, gradyan inişi (Gradient Descent) ve NumPy ile sıfırdan lineer regresyon (`hafta2_3b_donme_turev_gradyan_regresyon.ipynb`).
