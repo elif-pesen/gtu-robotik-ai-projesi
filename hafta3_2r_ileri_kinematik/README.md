@@ -15,7 +15,7 @@ Bağ uzunlukları $l_1 = 1.0\text{ m}$, $l_2 = 0.6\text{ m}$ ve eklem açıları
 
 - **Dirsek noktası:** $P_1 = (l_1 \cos q_1,\; l_1 \sin q_1)$
 - **Uç işlevci:** $x = l_1 \cos q_1 + l_2 \cos(q_1 + q_2)$, $y = l_1 \sin q_1 + l_2 \sin(q_1 + q_2)$, $\phi = q_1 + q_2$
-- **$SE(2)$ matris formu:** ${}^0T_2 = \operatorname{Rot}(q_1)\operatorname{Trans}_x(l_1)\operatorname{Rot}(q_2)\operatorname{Trans}_x(l_2)$
+- **$SE(2)$ matris formu:** ${}^0T_2 = \text{Rot}(q_1)\text{Trans}_x(l_1)\text{Rot}(q_2)\text{Trans}_x(l_2)$
 - **Çalışma alanı:** $0.4\text{ m} \le \sqrt{x^2 + y^2} \le 1.6\text{ m}$ (halka alanı $\approx 7.5398\text{ m}^2$)
 
 ## Dosyalar
